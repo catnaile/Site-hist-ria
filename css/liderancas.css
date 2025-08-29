@@ -1,0 +1,51 @@
+/*Tema claro*/
+.tema-claro {
+    background-color: #f7fcfd;
+    color: black;
+}
+
+.tema-claro #principal {
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+/*Tema escuro*/
+.tema-escuro {
+    background-color: #171D25;
+    color: white;
+}
+
+.tema-escuro #principal {
+    background-color: #0E141C;
+    color: white;
+    border-color: #030405;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.tema-escuro .card {
+    background-color: #0e1825;
+    color: white;
+    border-color: #000000;
+}
+
+
+.fixed-img {
+  height: 300px;       /* todas imagens terão a mesma altura */
+  object-fit: cover;   /* mantém proporção cortando excessos */
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;   /* ocupa a tela toda */
+  padding-bottom: 40px; /* espaço do fim da tela */
+  box-sizing: border-box;
+}
+
+p{
+    text-align: justify; 
+ }
+ 
